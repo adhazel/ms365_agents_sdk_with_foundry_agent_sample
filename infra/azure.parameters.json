@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "resourceBaseName": {
+      "value": "bot${{RESOURCE_SUFFIX}}"
+    },
+    "botPassword": {
+      "value": "${{SECRET_BOT_PASSWORD}}"
+    },
+    "botId": {
+      "value": "${{BOT_ID}}"
+    },
+    "botTenantId": {
+      "value": "${{BOT_TENANT_ID}}"
+    },
+    "botDisplayName": {
+      "value": "AI Foundry Demo Agent"
+    },
+    "existingWebAppName": {
+      "value": "bot${{RESOURCE_SUFFIX}}"
+    }
+  }
+}
